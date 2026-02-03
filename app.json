@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Daily Quotes",
+    "slug": "daily-quotes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/flash.png",
+    "scheme": "myquotesapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dailyquotes.bangla"
+    },
+    "android": {
+      "package": "com.dailyquotes.bangla",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/flash.png"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/flash.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/flash.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ac4815c8-6e07-4f7e-b31b-13e86c896cdd"
+      }
+    }
+  }
+}
